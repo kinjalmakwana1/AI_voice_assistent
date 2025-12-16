@@ -34,55 +34,73 @@ setup(
     include_package_data=True,
     python_requires=">=3.10",  # Match environment files (CPU/GPU envs use Python 3.10)
     
-    # Dependencies
+    # Dependencies - synced with requirements.txt
     install_requires=[
-        # Core dependencies
+        # Core ML/AI Framework
         "torch>=2.0.0",
-        "transformers>=4.30.0",
+        "transformers>=4.40.0,<4.46.0",
+        
+        # Speech-to-Text & Text-to-Speech
         "faster-whisper>=0.9.0",
         "TTS>=0.20.0",
         
-        # Audio processing
+        # Audio Processing
         "sounddevice>=0.4.6",
         "soundfile>=0.12.1",
         "numpy>=1.22.0",  # Compatible with TTS 0.22.0 which requires numpy==1.22.0 for Python 3.10
+        "librosa>=0.10.0",
+        "pydub>=0.25.1",
         
-        # Web framework (for API)
+        # Web Framework (for API)
         "fastapi>=0.100.0",
         "uvicorn[standard]>=0.23.0",
         
-        # Data validation
+        # Data Validation
         "pydantic>=2.0.0",
-        
-        # Type hints and protocols (required for core/interfaces.py)
         "typing-extensions>=4.5.0",
         
-        # Database (optional)
+        # Database
         "pymongo>=4.5.0",
         
-        # Utilities
-        "python-dotenv>=1.0.0",
+        # HTTP & Networking
+        "requests>=2.32.0",
+        
+        # Hugging Face Ecosystem (for model management)
+        "huggingface-hub>=0.24.0",
+        "safetensors>=0.4.0",
+        "accelerate>=1.1.0",
+        "datasets>=2.20.0",
+        "tokenizers>=0.20.0",
+        
+        # Monitoring & Logging
+        "psutil>=5.9.0",
+        
+        # Configuration
+        "pyyaml>=6.0.0",
+        "python-dotenv>=1.0.1",
     ],
     
     # Optional dependencies
     extras_require={
         "dev": [
+            # Testing Framework
             "pytest>=7.4.0",
             "pytest-cov>=4.1.0",
+            "pytest-asyncio>=0.21.0",
+            
+            # Code Quality & Formatting
             "black>=23.7.0",
             "flake8>=6.1.0",
             "mypy>=1.5.0",
-        ],
-        "audio": [
-            "pydub>=0.25.1",  # For audio conversion (requires ffmpeg)
-        ],
-        "hf": [
-            # Hugging Face ecosystem (optional, for advanced features)
-            "datasets>=2.20.0",
-            "accelerate>=1.1.0",
-            "safetensors>=0.4.0",
-            "huggingface-hub>=0.24.0",
-            "tokenizers>=0.20.0",
+            "isort>=5.12.0",
+            
+            # Type Checking
+            "types-requests>=2.31.0",
+            "types-pyyaml>=6.0.12",
+            
+            # Development Tools
+            "ipython>=8.12.0",
+            "ipdb>=0.13.13",
         ],
     },
     

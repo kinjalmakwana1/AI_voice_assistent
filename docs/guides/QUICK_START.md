@@ -2,22 +2,31 @@
 
 ## 🚀 Run Your Application - Easiest Way
 
-### ⭐ One-Command Setup & Run (Recommended)
+### ⭐ Quick Start (Recommended)
 
-```bash
-# Automatically sets up environment AND runs the application
-python run.py
+**Windows:**
+```batch
+# First time: Setup environment
+scripts\setup.bat
+
+# Then: Run application
+scripts\run.bat
 ```
 
-**OR on Windows:**
-```batch
-run.bat
+**Linux/macOS:**
+```bash
+# First time: Setup environment
+python env/setup_env.py
+
+# Then: Activate and run
+conda activate voice_assistant_gpu3080
+python -m voice_platform.main
 ```
 
 This will:
 1. ✅ Detect your hardware
 2. ✅ Create environment if needed
-3. ✅ Run the application automatically
+3. ✅ Run the application
 
 ---
 

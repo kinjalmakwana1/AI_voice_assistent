@@ -79,4 +79,17 @@ dmypy.json
 # PDM
 .pdm-python
 .pdm-build/
+pdm.lock
+
+# Environment and Package Management
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.installed.cfg
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
 

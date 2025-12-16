@@ -17,7 +17,6 @@ if __name__ == "__main__":
 
 # Use relative imports when possible, fallback to absolute
 try:
-    from services.infrastructure.config_service import ConfigService
     from services.infrastructure.logger_service import setup_logging, log_conversation
     from services.infrastructure.vad_service import VADService
     from services.infrastructure.audio_processor import AudioProcessor
@@ -35,7 +34,6 @@ try:
     from llms.TTS.tts_service import TTSService
 except ImportError:
     # Fallback to absolute imports
-    from voice_platform.services.infrastructure.config_service import ConfigService
     from voice_platform.services.infrastructure.logger_service import setup_logging, log_conversation
     from voice_platform.services.infrastructure.vad_service import VADService
     from voice_platform.services.infrastructure.audio_processor import AudioProcessor

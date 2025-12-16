@@ -54,11 +54,16 @@ docs/
 - **call_flow.md** - Call handling flow
 - **handoff_flow.md** - Handoff process flow
 
-### Guides (`guides/`)
+### Guides (`guides/`) ⭐
+- **SETUP_GUIDE.md** - Complete setup guide for new users
+- **QUICK_START.md** - Quick start guide
+- **QUICK_REFERENCE.md** - Command reference cheat sheet
+- **PROJECT_STRUCTURE.md** - Project structure overview
+- **OPTIMIZATION_SUMMARY.md** - Recent optimizations and improvements
+- **RUNNING_THE_APPLICATION.md** - Complete guide on setting up and running the application
 - **FILE_STRUCTURE.md** - File locations and data folder structure
 - **ENHANCEMENTS.md** - Features: variants, addons, allergens support
 - **DATA_FOLDER_REVIEW.md** - Data folder structure and review
-- **RUNNING_THE_APPLICATION.md** - Complete guide on setting up and running the application
 
 ### Reference (`reference/`)
 - **PRODUCTION_READINESS_REVIEW.md** - Production readiness assessment ⭐ **Most Recent**
@@ -76,8 +81,10 @@ docs/
 ## 📖 Quick Links
 
 ### Getting Started
-- [Getting Started](../README.md)
-- [Quick Start Guide](environment/QUICK_START.md)
+- [Getting Started](../README.md) ⭐ Main README
+- [Complete Setup Guide](guides/SETUP_GUIDE.md) ⭐ New users start here
+- [Quick Start Guide](guides/QUICK_START.md)
+- [Quick Reference](guides/QUICK_REFERENCE.md) - Command cheat sheet
 - [Running the Application](guides/RUNNING_THE_APPLICATION.md)
 
 ### Architecture & Design

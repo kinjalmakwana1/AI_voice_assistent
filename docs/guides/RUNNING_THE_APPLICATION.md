@@ -2,27 +2,34 @@
 
 Complete guide on how to set up the environment and run the voice assistant application.
 
-## ⭐ Easiest Way: Auto Setup & Run
+## ⭐ Easiest Way: Setup & Run
 
-### One-Command Solution
+### Windows (Recommended)
+
+```batch
+# First time: Setup environment
+scripts\setup.bat
+
+# Then: Run application
+scripts\run.bat
+```
+
+### Linux/macOS
 
 ```bash
-# Automatically sets up environment AND runs the application
-python run.py
+# First time: Setup environment
+python env/setup_env.py
+
+# Then: Activate and run
+conda activate voice_assistant_gpu3080
+python -m voice_platform.main
 ```
 
-**OR on Windows:**
-```batch
-run.bat
-```
-
-This script will:
+This will:
 1. ✅ Detect your hardware (CPU/RTX 3080/RTX 5080)
 2. ✅ Check if environment exists
 3. ✅ Create environment if needed
-4. ✅ Run the application automatically
-
-**No manual steps required!**
+4. ✅ Run the application
 
 ---
 
